@@ -854,10 +854,12 @@ export default function Home() {
             </div>
           )}
         </div>
-        <footer lang="en" className="app-credit">
-          <p className="credit-title">GTD-GoWork by BOM_GTD</p>
-          <p className="credit-tagline italic">Simple · Smart · Sustainable</p>
-          <p className="credit-tagline">Version {APP_VERSION} (Build {process.env.NEXT_PUBLIC_BUILD_DATE})</p>
+        <footer lang="en" className="gw-credit">
+          <div className="gw-name">GTD-GoWork</div>
+          <div className="gw-tag">Simple · Smart · Sustainable</div>
+          <div className="gw-line" aria-hidden="true" />
+          <div className="gw-by">Crafted by <b>BOM_GTD</b></div>
+          <span className="gw-ver">v{APP_VERSION} · build {process.env.NEXT_PUBLIC_BUILD_DATE}</span>
         </footer>
       </div>
       {/* Welcome Notice */}
