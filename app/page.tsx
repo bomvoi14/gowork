@@ -859,7 +859,7 @@ export default function Home() {
           <div className="gw-tag">Simple · Smart · Sustainable</div>
           <div className="gw-details">
             <div className="gw-line" aria-hidden="true" />
-            <div className="gw-by">Crafted by <b>BOM_GTD</b></div>
+            <div className="gw-by">Crafted by BOM_GTD</div>
             <span className="gw-ver">v{APP_VERSION} · build {process.env.NEXT_PUBLIC_BUILD_DATE}</span>
           </div>
         </footer>
